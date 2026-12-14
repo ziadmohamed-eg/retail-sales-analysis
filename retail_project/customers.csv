@@ -1,0 +1,301 @@
+customer_id,full_name,city,signup_date,segment
+1,John Foster,Cairo,2024-12-29,Regular
+2,Jamie Rhodes,Cairo,2024-11-27,New
+3,Aaron Jimenez,Alexandria,2025-04-17,VIP
+4,William Jones,Luxor,2025-04-16,New
+5,Nicholas Ramirez,Luxor,2025-04-10,New
+6,Veronica Henry,Mansoura,2025-04-08,New
+7,Donald Marshall,Aswan,2025-03-10,Regular
+8,Dr. Stephanie Bond,Cairo,2024-11-06,VIP
+9,Victoria Vincent,Giza,2025-03-03,New
+10,Sara Palmer,Aswan,2025-02-02,Regular
+11,Sarah Martin,Beni Suef,2025-08-11,New
+12,Daisy Smith,Tanta,2025-01-10,VIP
+13,Aaron Hernandez,Giza,2024-11-20,New
+14,Paul Rojas,Tanta,2025-01-01,Regular
+15,Diane Pierce,Giza,2025-12-14,Regular
+16,Tammie Mercado,Cairo,2024-12-24,VIP
+17,Mr. Jermaine Morales,Beni Suef,2024-10-24,VIP
+18,Daniel Garcia,Giza,2025-01-31,Regular
+19,Nicholas Deleon,Giza,2025-04-24,VIP
+20,Rachel Castro,Aswan,2024-11-23,VIP
+21,Logan Johnson,Beni Suef,2024-11-12,New
+22,Erik Ward,Luxor,2024-11-17,VIP
+23,Jonathan Mckenzie,Beni Suef,2024-12-01,New
+24,Tony Martin,Giza,2025-01-19,VIP
+25,Brenda Bentley,Mansoura,2024-11-06,New
+26,Aaron Escobar,Beni Suef,2025-01-01,Regular
+27,Eric Vance,Luxor,2024-11-01,Regular
+28,Amber Brown,Cairo,2026-07-21,VIP
+29,Laura Smith,Cairo,2025-03-03,Regular
+30,Debbie Blake,Tanta,2025-02-09,VIP
+31,Daniel Donovan,Luxor,2025-04-22,Regular
+32,Christopher Ramsey,Luxor,2025-03-21,New
+33,Derek Snyder,Mansoura,2025-01-25,New
+34,Rebecca Owens,Alexandria,2025-07-10,New
+35,Monique Lucas,Beni Suef,2024-12-13,VIP
+36,Kristen Smith,Beni Suef,2024-12-17,New
+37,Stephanie Dean,Luxor,2025-01-25,VIP
+38,Alexander Hernandez,Tanta,2024-11-03,New
+39,Charles Kennedy,Alexandria,2024-11-11,VIP
+40,Tracy Poole,Mansoura,2024-10-08,Regular
+41,Ashley Clay,Mansoura,2025-03-19,New
+42,Paul Hodge,Luxor,2024-12-25,New
+43,Christopher Pitts,Beni Suef,2025-08-30,VIP
+44,Bryan Flores,Beni Suef,2025-02-04,Regular
+45,Samantha Stewart,Tanta,2024-12-22,Regular
+46,Angel Parker,Alexandria,2024-12-06,VIP
+47,Traci Scott,Mansoura,2025-09-25,Regular
+48,Jacob Simmons,Luxor,2026-04-09,New
+49,Tanya Reeves,Aswan,2025-04-03,New
+50,Brian Wong,Giza,2025-05-01,VIP
+51,Rebecca White,Beni Suef,2025-01-06,Regular
+52,Carol Young,Luxor,2025-10-25,VIP
+53,Joan Martin,Tanta,2025-03-21,New
+54,Jamie Owen,Mansoura,2025-07-31,Regular
+55,Derrick Long,Tanta,2024-11-04,Regular
+56,Karen Green,Tanta,2025-06-22,VIP
+57,John Campbell,Aswan,2025-02-16,New
+58,Nicole Lane,Giza,2025-03-28,VIP
+59,Joshua Brock,Beni Suef,2024-12-31,Regular
+60,Dr. Anna Choi,Alexandria,2025-01-16,VIP
+61,Kelly Phelps,Aswan,2025-07-09,New
+62,George Mercado,Tanta,2024-12-17,New
+63,Amber Reilly,Aswan,2025-04-28,VIP
+64,Rebecca Wallace,Mansoura,2024-11-25,Regular
+65,Tyler Villarreal,Giza,2025-02-13,Regular
+66,Deanna Carr,Cairo,2025-04-01,Regular
+67,Robert Thompson,Mansoura,2024-11-07,New
+68,Bernard Palmer,Luxor,2025-08-29,New
+69,James Kim,Mansoura,2025-03-30,Regular
+70,Sandra Jackson,Alexandria,2025-01-02,VIP
+71,Jacob Young,Tanta,2025-04-03,Regular
+72,Karen Hernandez,Giza,2024-11-16,Regular
+73,Stacie Hernandez,Luxor,2024-12-04,Regular
+74,William Padilla,Aswan,2025-06-07,Regular
+75,Brittany Hardy,Aswan,2025-05-14,VIP
+76,Gary Martin,Aswan,2024-12-20,New
+77,Kelly Mitchell,Cairo,2024-12-25,Regular
+78,Carol Harrington,Tanta,2025-02-05,VIP
+79,Jennifer Johnson,Tanta,2025-04-26,New
+80,Natasha Wilson,Mansoura,2025-08-24,Regular
+81,James Harris,Aswan,2025-08-03,Regular
+82,Grant Ruiz,Beni Suef,2024-10-31,Regular
+83,Kirk Turner,Alexandria,2024-11-23,Regular
+84,Lindsay Gaines,Tanta,2024-12-24,VIP
+85,Crystal Bruce,Beni Suef,2025-12-28,New
+86,Diana Dillon,Aswan,2025-05-28,Regular
+87,Angela Porter,Aswan,2025-07-16,Regular
+88,Madison Thomas,Mansoura,2025-06-15,New
+89,Tyler Strong,Mansoura,2024-11-07,New
+90,Louis Ward,Luxor,2025-11-28,Regular
+91,Dawn Morgan,Alexandria,2025-02-14,VIP
+92,Chase Greene,Aswan,2024-11-05,New
+93,Marcus Wood,Alexandria,2025-09-13,Regular
+94,Tiffany Bush,Beni Suef,2024-12-11,VIP
+95,Melinda Young,Cairo,2024-12-01,Regular
+96,Kathleen Stokes,Beni Suef,2025-09-08,VIP
+97,Valerie Montgomery,Tanta,2024-10-24,New
+98,Sharon Hernandez,Beni Suef,2024-11-11,Regular
+99,Sherry Smith,Cairo,2024-12-18,Regular
+100,Thomas Gonzalez,Giza,2024-12-17,VIP
+101,Tyler Peterson,Luxor,2024-11-23,New
+102,Robert Howard,Tanta,2025-01-06,Regular
+103,Alexander Haynes,Tanta,2024-11-01,VIP
+104,Evan Booker,Giza,2025-06-23,Regular
+105,Austin Martinez,Mansoura,2025-04-23,New
+106,Guy Moreno,Alexandria,2025-02-05,VIP
+107,Gabriella Higgins,Beni Suef,2025-02-05,Regular
+108,Chris Taylor,Beni Suef,2024-12-28,VIP
+109,Steven Hughes,Tanta,2024-11-21,VIP
+110,Henry Daniel,Luxor,2024-11-01,New
+111,Jasmine Taylor,Mansoura,2025-02-27,New
+112,Stephen Taylor,Mansoura,2025-02-22,New
+113,Jessica Wagner,Beni Suef,2024-11-22,VIP
+114,Hannah Davis,Alexandria,2025-08-14,New
+115,Travis Ryan,Cairo,2024-12-01,New
+116,Ronald Martinez,Tanta,2024-12-12,Regular
+117,Amy Diaz,Giza,2025-02-25,VIP
+118,Caroline Mcguire,Beni Suef,2024-11-28,New
+119,Dawn Carter,Luxor,2025-10-14,Regular
+120,James Wells,Luxor,2024-12-30,VIP
+121,Valerie Gardner,Giza,2025-06-18,Regular
+122,Oscar Harper,Aswan,2024-12-17,Regular
+123,Lisa Sullivan,Cairo,2024-12-26,Regular
+124,Calvin Fowler,Aswan,2025-01-19,New
+125,Rachael Hendrix,Tanta,2024-12-15,VIP
+126,Melissa Johnson,Mansoura,2025-07-31,New
+127,Linda Young,Tanta,2025-08-05,Regular
+128,Alexander Miller,Tanta,2025-01-10,Regular
+129,Jessica Burnett,Beni Suef,2025-04-19,Regular
+130,Heather Clay,Mansoura,2025-10-17,New
+131,Ronald Peters,Giza,2024-12-10,New
+132,Matthew Daugherty,Alexandria,2025-03-20,New
+133,Stephen Lam,Mansoura,2024-11-27,Regular
+134,Tyler Little,Luxor,2025-03-12,Regular
+135,Andrea Lawrence,Giza,2024-11-16,Regular
+136,Patrick Brown,Beni Suef,2025-12-11,Regular
+137,John Mcknight,Mansoura,2025-10-28,VIP
+138,Leah Jones,Giza,2026-09-16,Regular
+139,Meghan Foster,Mansoura,2025-12-19,Regular
+140,Steven Brooks,Aswan,2024-11-18,New
+141,Kristina Gonzalez,Alexandria,2025-02-08,New
+142,Ronald Michael,Tanta,2024-10-15,VIP
+143,Laurie Mason,Giza,2025-04-01,New
+144,Eddie Sanchez,Tanta,2025-11-10,New
+145,Scott Young,Cairo,2024-12-31,VIP
+146,Lauren Noble,Mansoura,2025-02-25,New
+147,Melissa Smith,Aswan,2025-05-01,New
+148,Benjamin Andrews,Giza,2025-09-05,New
+149,Maria Brown,Cairo,2025-06-01,Regular
+150,Jorge Austin,Tanta,2026-08-14,New
+151,Alexandria Russell,Aswan,2025-07-09,Regular
+152,Blake Harper,Luxor,2024-11-05,New
+153,Barbara Hood,Cairo,2026-05-23,Regular
+154,Courtney Mendez,Tanta,2024-12-24,New
+155,Melissa Cross,Aswan,2024-12-18,New
+156,Alisha Mcdonald,Tanta,2024-11-04,New
+157,Katie Lamb,Mansoura,2024-10-17,New
+158,Heather Berry,Tanta,2025-03-31,VIP
+159,Regina Whitaker,Alexandria,2025-03-30,Regular
+160,Andrew Oliver,Beni Suef,2024-11-30,VIP
+161,Erica Rodriguez,Aswan,2025-11-01,VIP
+162,Joshua Dominguez,Mansoura,2024-10-23,Regular
+163,Megan Fox,Luxor,2024-12-01,VIP
+164,Tiffany Sanders,Beni Suef,2025-02-25,VIP
+165,Brittany Alvarez,Giza,2025-04-22,VIP
+166,Jose Wallace,Giza,2025-02-10,VIP
+167,Carlos Myers,Giza,2024-12-29,Regular
+168,David Weiss,Alexandria,2025-04-24,New
+169,Melissa Hampton,Aswan,2024-11-19,Regular
+170,Brittany Blair,Cairo,2025-07-03,Regular
+171,Scott Bryant,Alexandria,2025-04-19,Regular
+172,Jessica Lambert,Beni Suef,2025-08-13,Regular
+173,Aaron Gordon Jr.,Mansoura,2024-11-18,Regular
+174,Jamie Kelly,Luxor,2024-12-19,Regular
+175,Megan Martinez,Beni Suef,2025-03-26,New
+176,Becky Scott,Mansoura,2025-05-09,VIP
+177,Juan Ross,Aswan,2024-12-25,Regular
+178,Kendra Hull,Aswan,2026-04-05,Regular
+179,John Smith,Tanta,2025-01-07,New
+180,Rodney Johnson,Giza,2025-02-18,Regular
+181,Anthony Ellis,Alexandria,2024-12-26,Regular
+182,Michael Porter,Mansoura,2025-01-11,Regular
+183,Vanessa Hatfield,Mansoura,2026-10-14,New
+184,Jessica Jones,Tanta,2025-10-10,Regular
+185,Michelle Jones,Mansoura,2025-06-26,New
+186,Selena Christian DVM,Luxor,2024-10-18,VIP
+187,Gabriella Fowler,Aswan,2025-04-18,New
+188,Billy Hansen,Luxor,2024-12-27,Regular
+189,Benjamin Terrell,Giza,2025-01-12,VIP
+190,Mrs. Sarah Gibson,Alexandria,2025-02-02,New
+191,Marissa Salinas,Beni Suef,2024-10-26,New
+192,Lindsey Buchanan,Mansoura,2024-12-31,New
+193,Christopher Hall,Alexandria,2025-02-05,New
+194,Craig Townsend,Tanta,2025-04-23,New
+195,Stacy Walker,Luxor,2025-03-07,Regular
+196,Mckenzie Mcdonald,Mansoura,2025-08-09,Regular
+197,Sheila Taylor,Cairo,2025-04-24,VIP
+198,Malik Taylor,Tanta,2024-11-20,VIP
+199,Corey Craig,Giza,2025-02-19,VIP
+200,Holly Wolfe,Tanta,2025-03-03,New
+201,Robert Henry,Alexandria,2025-01-21,VIP
+202,Stephanie Williams,Luxor,2025-05-16,New
+203,Ryan Taylor,Cairo,2025-06-17,New
+204,Kathleen Lewis,Giza,2025-02-04,Regular
+205,Shari Dyer,Luxor,2024-11-21,Regular
+206,Brittany Guzman,Beni Suef,2025-07-06,Regular
+207,Shaun Medina,Alexandria,2024-11-29,VIP
+208,Paul Pittman,Tanta,2025-03-19,Regular
+209,Jonathan Smith,Luxor,2025-10-29,New
+210,Samantha Perry,Tanta,2026-01-29,New
+211,Martha White,Cairo,2025-02-09,VIP
+212,Karen Mason,Alexandria,2025-03-12,New
+213,Adam Blair,Tanta,2025-01-10,Regular
+214,Andrew Molina,Beni Suef,2024-12-20,VIP
+215,Alexis House,Aswan,2025-01-20,VIP
+216,Patrick Orr,Tanta,2025-04-09,VIP
+217,Steven Mann,Giza,2025-05-08,Regular
+218,Jennifer Johnson,Cairo,2025-09-21,Regular
+219,Danielle Wagner,Luxor,2025-09-13,VIP
+220,Kyle Thompson,Aswan,2024-11-30,VIP
+221,Joseph Larson,Luxor,2025-04-30,Regular
+222,Kristen Jackson,Alexandria,2025-03-24,VIP
+223,Wendy Moreno,Cairo,2024-12-17,Regular
+224,Sherri Lynch,Cairo,2024-12-04,New
+225,Christopher Fleming,Alexandria,2024-12-13,VIP
+226,James Porter,Tanta,2024-11-27,Regular
+227,Lindsey Williams,Tanta,2024-12-26,Regular
+228,Traci Gonzales,Aswan,2025-06-16,New
+229,Ronald Jefferson,Beni Suef,2024-11-16,VIP
+230,John Stewart,Tanta,2024-12-22,Regular
+231,Amanda Ford,Cairo,2025-01-31,New
+232,Kevin Carroll,Giza,2024-12-09,Regular
+233,Robert Wallace,Tanta,2025-12-15,VIP
+234,Kathryn Clark,Aswan,2025-05-21,VIP
+235,Frank Jackson,Luxor,2025-03-07,New
+236,Joshua Lam,Giza,2025-02-12,VIP
+237,Keith Davis,Mansoura,2024-12-09,New
+238,Jeffery Vaughn,Mansoura,2024-11-17,VIP
+239,Shannon Price,Luxor,2024-10-28,New
+240,Steve Williams,Beni Suef,2024-12-03,Regular
+241,Mr. Christopher Wilson,Alexandria,2025-05-20,VIP
+242,Brenda Noble,Tanta,2025-04-16,New
+243,Robert Dunn,Aswan,2024-12-01,VIP
+244,Ann Mcneil,Mansoura,2025-05-05,New
+245,Audrey Sheppard,Alexandria,2026-03-19,New
+246,Bryan Weaver,Beni Suef,2025-02-25,VIP
+247,Chad Gonzales,Beni Suef,2024-12-04,VIP
+248,Jose Reid,Mansoura,2025-04-15,New
+249,Christine Brown,Aswan,2024-11-14,New
+250,Jacqueline Cervantes,Beni Suef,2024-10-19,Regular
+251,Leonard Marquez,Luxor,2025-04-04,Regular
+252,Jessica Patterson,Mansoura,2025-10-20,Regular
+253,Kayla Tanner,Alexandria,2024-12-27,VIP
+254,Andrea Williams,Cairo,2024-12-28,New
+255,Michael Sanchez,Luxor,2025-01-10,Regular
+256,Kenneth Hayes,Tanta,2025-02-26,New
+257,Scott Jones,Luxor,2025-06-10,VIP
+258,Robert Black,Giza,2025-04-02,Regular
+259,Brandon Edwards,Aswan,2025-01-02,VIP
+260,Michael Adams,Giza,2025-03-24,New
+261,Sarah Fitzpatrick,Beni Suef,2025-10-13,VIP
+262,Ian Powell,Aswan,2025-01-31,Regular
+263,Gregory Patel,Cairo,2025-09-02,VIP
+264,Craig Bowers,Mansoura,2025-02-08,VIP
+265,John Mccoy,Alexandria,2024-11-12,New
+266,Ana Pruitt,Tanta,2025-11-05,Regular
+267,Sean Henry,Cairo,2025-01-27,Regular
+268,Shawn Espinoza,Tanta,2026-10-02,VIP
+269,Laura Dennis,Aswan,2024-10-20,New
+270,Daniel Brown,Luxor,2024-12-24,VIP
+271,Roger Miller,Alexandria,2025-10-08,New
+272,Robert Estrada,Aswan,2025-02-03,Regular
+273,Mitchell Brown,Mansoura,2026-08-24,New
+274,Lance Nelson,Cairo,2025-11-13,VIP
+275,Andrew Petersen,Luxor,2025-11-13,VIP
+276,Joseph Massey,Cairo,2025-01-29,Regular
+277,Justin Ortiz,Cairo,2025-08-04,Regular
+278,Michael Mcknight,Giza,2025-03-03,VIP
+279,Lori Harrington,Alexandria,2025-08-06,New
+280,Adam Williams,Tanta,2025-07-14,New
+281,Megan Brewer,Luxor,2025-02-01,Regular
+282,Travis Sosa,Luxor,2024-12-29,Regular
+283,Troy Wood,Luxor,2024-12-21,VIP
+284,Jamie Massey,Tanta,2025-01-19,New
+285,Sean Wells,Luxor,2025-02-02,New
+286,William Fisher,Giza,2025-01-07,New
+287,Jennifer Taylor,Alexandria,2025-01-04,VIP
+288,Amanda Rangel,Luxor,2025-01-07,New
+289,John Maldonado,Tanta,2025-03-15,VIP
+290,Sean Meyer,Giza,2026-01-06,Regular
+291,Maria Moore,Tanta,2025-02-06,VIP
+292,Anthony Wright,Cairo,2024-11-16,New
+293,William Barry,Giza,2025-01-13,New
+294,Dakota Reed,Giza,2024-11-23,Regular
+295,Jared Reyes,Tanta,2024-12-12,New
+296,Jared Duran,Luxor,2025-02-10,New
+297,Jennifer Banks,Alexandria,2025-04-16,VIP
+298,Michael Robinson MD,Tanta,2025-03-01,VIP
+299,Cody Stone,Giza,2026-01-11,Regular
+300,Alexis Ashley,Beni Suef,2025-10-29,VIP

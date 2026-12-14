@@ -1,0 +1,21 @@
+product_id,product_name,category,unit_price
+1,Laptop,Electronics,25000.0
+2,Smartphone,Electronics,12000.0
+3,Headphones,Electronics,1500.0
+4,Smart Watch,Electronics,3500.0
+5,T-Shirt,Clothing,350.0
+6,Jeans,Clothing,700.0
+7,Jacket,Clothing,1200.0
+8,Sneakers,Clothing,1800.0
+9,Rice 5kg,Groceries,120.0
+10,Cooking Oil,Groceries,95.0
+11,Coffee,Groceries,180.0
+12,Chocolate,Groceries,60.0
+13,Desk Lamp,Home,450.0
+14,Blender,Home,900.0
+15,Bedsheet Set,Home,650.0
+16,Face Cream,Beauty,250.0
+17,Shampoo,Beauty,130.0
+18,Perfume,Beauty,850.0
+19,Notebook,Stationery,40.0
+20,Pen Pack,Stationery,25.0
