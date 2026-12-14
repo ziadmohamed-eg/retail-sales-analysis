@@ -36,6 +36,8 @@ customers 1---* orders 1---* order_items *---1 products
 
 `retail_erd.png` is the entity-relationship diagram (drawn on dbdiagram.io).
 
+![Entity-relationship diagram](retail_erd.png)
+
 ## Approach
 
 1. **Schema and ERD.** Four linked tables covering the sale from customer to product, so every number in the report can be traced back to a row.
@@ -59,6 +61,16 @@ customers 1---* orders 1---* order_items *---1 products
 - **Forecast:** roughly 713k EGP per month for December 2026 to February 2027.
 - **RFM:** Champions are 37 customers but 24.3% of revenue; At Risk is 54 customers and 23.1% of revenue.
 
+## Visuals
+
+![Retail sales overview](dashboard_preview.png)
+
+*Static chart set generated from `retail_project/retail.db` for this README: the headline numbers, monthly revenue, revenue by category and revenue by segment. The interactive version is `sales_dashboard.pbix`, which needs Power BI Desktop.*
+
+![Key Findings sheet](excel_key_findings.png)
+
+*The Key Findings sheet that opens `sales_flat.xlsx`: the headline numbers, what they mean, and what to do next.*
+
 ## Tools
 
 SQLite, Python 3 (pandas, numpy, matplotlib, Faker), Excel (pivot tables, charts), Power BI Desktop, dbdiagram.io for the ERD.
@@ -74,6 +86,8 @@ retail_project/retail.db                    SQLite database (the reference datas
 retail_project/*.csv                        the same data as CSV exports
 sales_flat.xlsx                             Excel report: Key Findings, Category, Segment, Monthly
 sales_dashboard.pbix                        Power BI dashboard
+dashboard_preview.png                       static chart set generated from retail.db (shown above)
+excel_key_findings.png                      the Key Findings sheet from the Excel report
 Retail_Sales_Project_Documentation.pdf      four-page documentation (Arabic)
 Retail_Sales_Project_Documentation.docx     same document, editable
 ```
